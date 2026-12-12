@@ -49,3 +49,5 @@ For watching the demo, go to -  https://tanzil-alam.github.io/Text-to-Max7219/
 # My Idea
 Since, its hard for people to generate custom text in Max7219 Module, I tried to make a website to solve the problem.
 # Image
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2a6403f3-fcd2-475b-9af7-64989efa2002" />
