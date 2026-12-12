@@ -23,7 +23,9 @@ body {
 
 .output-box #outputText {
     width: 600px;
-    min-height: 250px;
+    height: 250px;
+    overflow-y: auto;
+    overflow-x: hidden;
     box-sizing: border-box;
     padding: 8px 10px;
     border: 2px solid rgb(0, 8, 255);
@@ -32,10 +34,10 @@ body {
     color: #ffffff;
     white-space: pre-wrap;
     word-wrap: break-word;
+    overflow-wrap: break-word;
     position: relative;
     left: -150px;
     top: 100px;
-
 }
 
 .scroll {
@@ -47,6 +49,7 @@ body {
     position: relative;
     left: 705px;
     top: -170px;
+    z-index: 10;
 }
 
 .scroll input {
