@@ -78,3 +78,14 @@ document.getElementById('generateBtn').addEventListener('click', () => {
         .replace(/__CS__/g, pin('csInput', 10))
         .replace(/__MESSAGE__/g, escapeCpp(text));
 });
+const out = document.getElementById('outputText');
+
+document.getElementById('copyBtn').onclick = () => {
+    if (out.textContent) navigator.clipboard.writeText(out.textContent);
+};
+
+document.getElementById('clearBtn').onclick = () => {
+    out.textContent = '';
+    ['username', 'dinInput', 'clkInput', 'csInput'].forEach(id => document.getElementById(id).value = '');
+    document.getElementById('scrollToggle').checked = false;
+};

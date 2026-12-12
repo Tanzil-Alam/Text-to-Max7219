@@ -116,3 +116,28 @@ body {
     max-width: 100px;
     max-height: 10px;
 }
+
+.btn {
+    padding: 10px 22px;
+    margin: 8px 6px;
+    font-size: 15px;
+    color: #fff;
+    background: #2600ff;
+    cursor: pointer;
+    position: relative;
+    left: 550px;
+    top: -25px;
+}
+
+.btn:hover {
+    opacity: 0.70;
+    transform: scale(1.03);
+}
+
+#copyBtn {
+    background: #1100ff;
+}
+
+#clearBtn {
+    background: #030bff;
+}
