@@ -4,11 +4,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Text-to-Max7219</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
+    <div style="text-align: center; color: rgb(38, 0, 255);">
+        <H1>Type Text Below To Generate the text in your Led Dot Matrix</H1>
+    </div>
+    <div class="field">
+        <input id="username" type="username" placeholder="" required />
+        <label for="username">Text</label>
+    </div>
+    </div>
+    <div class="field output-box">
+        <label>OUTPUT</label>
+        <div id="outputText"></div>
+        <span class="hint">GENERATED CODE APPEARS HERE</span>
+    </div>
 </body>
 
 </html>
